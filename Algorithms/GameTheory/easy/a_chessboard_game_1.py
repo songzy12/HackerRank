@@ -73,7 +73,7 @@ def compute(size):
     return cells
 
 
-def printChessboard(cells, size):
+def printBoard(cells, size):
     print()
     for i in range(1, size + 1):
         row = ""
@@ -85,7 +85,7 @@ def printChessboard(cells, size):
 def chessboardGame(x, y):
     size = 15
     cells = compute(size)
-    # printChessboard(cells, size)
+    # printBoard(cells, size)
 
     if cells[(x, y)]["status"] == "W":
         return "First"

@@ -5,10 +5,15 @@
 import os
 
 
-def nimGame(pile):
+def computeNimSum(pile):
     xor_sum = 0
     for stones in pile:
         xor_sum ^= stones
+    return xor_sum
+
+
+def nimGame(pile):
+    xor_sum = computeNimSum(pile)
 
     if xor_sum != 0:
         return "First"
